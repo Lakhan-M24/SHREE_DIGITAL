@@ -100,3 +100,4 @@ Expenses), a Service Distribution donut, and a Most Used Services list.
 Passwords are stored in plaintext to match the original project. For real
 production use, switch to Django's hashed password auth.
 "# SHREE_DIGITAL" 
+"# shree" 
